@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Противодействие коррупции | Байкинский сельсовет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-lang="ru">
+
+<header>
+    <div class="header-top">
+        <div class="logo" data-lang-key="logo">Байкинский сельсовет</div>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="changeLang('ru')">🇷🇺 Русский</button>
+            <button class="lang-btn" onclick="changeLang('ba')">🇧🇦 Башҡорт</button>
+            <button class="lang-btn" onclick="changeLang('tt')">🇹🇹 Татарча</button>
+            <button class="lang-btn" onclick="changeLang('en')">🇬🇧 English</button>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html" data-lang-key="nav-main">Главная</a></li>
+            <li><a href="o-nashem-poselenii.html" data-lang-key="nav-about">О нашем поселении</a></li>
+            <li><a href="perechen-uchrezhdenij-organizatsij.html">Перечень учреждений, организаций</a></li>
+            <li><a href="iz-istorii-sela-bajki.html">Из истории села Байки</a></li>
+            <li><a href="rik-muzej.html">РИК Музей Караидельский район</a></li>
+            <li><a href="shema-karaidelskogo-rajona.html">Схема Караидельского района</a></li>
+            <li><a href="prokuratura-informiruet.html">Прокуратура информирует</a></li>
+            <li><a href="protivodejstvie-korruptsii.html">Противодействие коррупции</a></li>
+            <li><a href="antiterror.html">Безопасность населения</a></li>
+            <li><a href="podderzhka-predprinimatelstva.html">Поддержка предпринимательства</a></li>
+            <li><a href="mestnoe-samoupravlenie.html">Местное самоуправление</a></li>
+            <li><a href="uslugi.html" data-lang-key="nav-services">Услуги</a></li>
+            <li><a href="karta.html" data-lang-key="nav-map">Интерактивная карта</a></li>
+            <li><a href="lk.html" data-lang-key="nav-cabinet">Личный кабинет</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <section class="content">
+        <h2>Противодействие коррупции</h2>
+        <p>На этой странице размещены документы и информация о мерах по противодействию коррупции в администрации сельского поселения.</p>
+
+        <h3>Нормативные правовые акты</h3>
+        <ul>
+            <li><a href="http://sp-baiki.ru/federalnyj-zakon-ot-25-dekabrya-2008-g-273-fz-o-protivodejstvii-korruptsii/">Федеральный закон от 25.12.2008 № 273-ФЗ «О противодействии коррупции»</a></li>
+            <li><a href="http://sp-baiki.ru/ukaz-prezidenta-rf-ot-19-maya-2008-g-815-o-merah-po-protivodejstviyu-korruptsii/">Указ Президента РФ от 19.05.2008 № 815 «О мерах по противодействию коррупции»</a></li>
+            <li><a href="http://sp-baiki.ru/reshenie-soveta-ot-25-12-2015-ob-utverzhdenii-programmy-protivodejstviya-korruptsii/">Решение Совета от 25.12.2015 «Об утверждении программы противодействия коррупции»</a></li>
+        </ul>
+
+        <h3>Сведения о доходах</h3>
+        <p>Сведения о доходах, расходах, об имуществе и обязательствах имущественного характера главы и муниципальных служащих:</p>
+        <ul>
+            <li><a href="svedeniya-o-dohodah-munits-sluzhashhih.html">Сведения за 2025 год</a></li>
+            <li><a href="svedeniya-o-dohodah-munits-sluzhashhih-2024.html">Сведения за 2024 год</a></li>
+        </ul>
+
+        <h3>Комиссия по соблюдению требований к служебному поведению</h3>
+        <p>Состав комиссии, порядок работы, уведомления о конфликте интересов.</p>
+
+        <h3>Обратная связь для сообщений о фактах коррупции</h3>
+        <p>Телефон доверия: (34744) 2-68-30 (доб. 105). Электронная почта: korrupciya@baiki.ru</p>
+    </section>
+
+    <aside class="sidebar">...</aside>
+</main>
+
+<!-- Модальные окна -->
+<div id="modal-zapisc" class="modal">
+    <div class="modal-content">
+        <h3 data-lang-key="record-title">Записаться на приём к главе</h3>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="ФИО" required class="form-input"><br><br>
+            <input type="tel" placeholder="Телефон" required class="form-input"><br><br>
+            <textarea placeholder="Тема обращения" required class="form-textarea"></textarea><br><br>
+            <button type="submit" data-lang-key="send" class="form-submit">Отправить заявку</button>
+        </form>
+    </div>
+</div>
+
+<div id="modal-problem" class="modal">
+    <div class="modal-content">
+        <h3 data-lang-key="problem-title">Сообщить о проблеме</h3>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Адрес" required class="form-input"><br><br>
+            <textarea placeholder="Опишите проблему" required class="form-textarea"></textarea><br><br>
+            <button type="submit" data-lang-key="send" class="form-submit">Отправить сообщение</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p data-lang-key="footer-text">Официальный сайт администрации Байкинского сельсовета © 2026</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

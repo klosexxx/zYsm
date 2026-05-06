@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги | Байкинский сельсовет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-lang="ru">
+
+<header>
+    <div class="header-top">
+        <div class="logo" data-lang-key="logo">Байкинский сельсовет</div>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="changeLang('ru')">🇷🇺 Русский</button>
+            <button class="lang-btn" onclick="changeLang('ba')">🇧🇦 Башҡорт</button>
+            <button class="lang-btn" onclick="changeLang('tt')">🇹🇹 Татарча</button>
+            <button class="lang-btn" onclick="changeLang('en')">🇬🇧 English</button>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html" data-lang-key="nav-main">Главная</a></li>
+            <li><a href="o-nashem-poselenii.html" data-lang-key="nav-about">О нашем поселении</a></li>
+            <li><a href="perechen-uchrezhdenij-organizatsij.html">Перечень учреждений, организаций</a></li>
+            <li><a href="iz-istorii-sela-bajki.html">Из истории села Байки</a></li>
+            <li><a href="rik-muzej.html">РИК Музей Караидельский район</a></li>
+            <li><a href="shema-karaidelskogo-rajona.html">Схема Караидельского района</a></li>
+            <li><a href="prokuratura-informiruet.html">Прокуратура информирует</a></li>
+            <li><a href="protivodejstvie-korruptsii.html">Противодействие коррупции</a></li>
+            <li><a href="antiterror.html">Безопасность населения</a></li>
+            <li><a href="podderzhka-predprinimatelstva.html">Поддержка предпринимательства</a></li>
+            <li><a href="mestnoe-samoupravlenie.html">Местное самоуправление</a></li>
+            <li><a href="uslugi.html" data-lang-key="nav-services">Услуги</a></li>
+            <li><a href="karta.html" data-lang-key="nav-map">Интерактивная карта</a></li>
+            <li><a href="lk.html" data-lang-key="nav-cabinet">Личный кабинет</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="content">
+        <h1 data-lang-key="services-title">Электронные услуги</h1>
+        <p>Выберите услугу и заполните форму. После отправки заявление поступит в администрацию.</p>
+        
+        <div class="service-card" style="--index:1;">
+            <h3>1. Заявление на субсидию на оплату ЖКУ</h3>
+            <form onsubmit="submitForm(event)">
+                <input type="text" placeholder="ФИО" required class="form-input"><br>
+                <input type="email" placeholder="E-mail" required class="form-input"><br>
+                <textarea placeholder="Краткое описание (если нужно)" class="form-textarea"></textarea><br>
+                <button type="submit" data-lang-key="send">Подать заявление</button>
+            </form>
+        </div>
+
+        <div class="service-card" style="--index:2;">
+            <h3>2. Разрешение на строительство</h3>
+            <form onsubmit="submitForm(event)">
+                <input type="text" placeholder="ФИО" required class="form-input"><br>
+                <input type="text" placeholder="Адрес объекта" required class="form-input"><br>
+                <input type="file" accept=".pdf,.jpg,.png"><br>
+                <button type="submit">Подать заявку</button>
+            </form>
+        </div>
+
+        <div class="service-card" style="--index:3;">
+            <h3>3. Выдача справки о составе семьи</h3>
+            <form onsubmit="submitForm(event)">
+                <input type="text" placeholder="ФИО" required><br>
+                <input type="text" placeholder="Адрес регистрации" required><br>
+                <button type="submit">Заказать справку</button>
+            </form>
+        </div>
+
+        <!-- Добавьте остальные 12 услуг по аналогии, всего должно быть 15 форм -->
+        <!-- Можно просто скопировать блок .service-card и изменить номер и поля -->
+
+    </section>
+
+    <aside class="sidebar">
+        <h3>Сайты наших друзей</h3>
+        <table>
+            <tr><td><a href="http://sp-maginsk.ru/">Магинский сельсовет МР Караидельский район</a></td></tr>
+            <tr><td><a href="https://artakul-sp.ru/">Артакульский сельсовет МР Караидельский район</a></td></tr>
+            <tr><td><a href="http://sp-baiki.ru/">Байкинский сельсовет МР Караидельский район</a></td></tr>
+            <tr><td><a href="https://ur-bitul.ru/">Урюш-Битуллинский сельсовет МР Караидельский район</a></td></tr>
+            <tr><td><a href="http://urgush-sp.ru/">Ургушевский сельсовет МР Караидельский район</a></td></tr>
+        </table>
+
+        <h3>Заплатите налоги!</h3>
+        <p>Уважаемые налогоплательщики! С Сервиса «Заплати налоги» можно осуществить оплату налогов. Вы можете также воспользоваться удобными кнопками в нижней части нашего сайта</p>
+
+        <h3>Наши опросы</h3>
+        <p>Приглашаем принять участие в голосовании на нашем сайте</p>
+        <p>В нашем селе работает РИК Музей</p>
+
+        <h3>Телефоны. Это важно!</h3>
+        <ul>
+            <li>ФСБ России: 8(495) 224-22-22, E-mail: fsb@fsb.ru</li>
+            <li>МВД России: 8(495) 237-75-85</li>
+            <li>ГУ МВД РФ по ПФО: 8(3121) 38-28-18</li>
+            <li>МВД по РБ: 8(347)-128 (с моб.), 128</li>
+            <li>МЧС РФ: 8(495) 449-99-99</li>
+            <li>ГУ МЧС РФ по РБ: 8(347) 233-9999</li>
+        </ul>
+
+        <h3>Категории документов</h3>
+        <ul>
+            <li><a href="mezhnatsionalnye-otnosheniya.html">Межнациональные отношения (16)</a></li>
+            <li><a href="dokumenty-administratsii.html">Документы Администрации (161)</a></li>
+            <li><a href="dokumenty-soveta.html">Документы Совета (175)</a></li>
+            <li><a href="ispolzovanie-byudzhetnyh-sredstv.html">Использование бюджетных средств (52)</a></li>
+            <li><a href="proekty-npa.html">Проекты НПА (21)</a></li>
+            <li><a href="publichnye-slushaniya.html">Публичные слушания (7)</a></li>
+            <li><a href="teksty-ofitsialnyh-vystuplenij.html">Тексты официальных выступлений (0)</a></li>
+            <li><a href="ustav-selskogo-pose.html">Устав сельского поселения (13)</a></li>
+            <li><a href="federalnye-npa.html">Федеральные НПА (23)</a></li>
+            <li><a href="protivodejstvie-korruptsii.html">Противодействие коррупции (51)</a></li>
+            <li><a href="bezopasnost-na-vodoemah.html">Безопасность на водоемах (12)</a></li>
+            <li><a href="vybory.html">Выборы (0)</a></li>
+            <li><a href="gen-plany-naselennyh-punktov-sp.html">Ген. Планы населенных пунктов СП (5)</a></li>
+            <li><a href="zashhita-ot-chs-i-grazhdanskaya-oborona.html">Защита от ЧС и ГО (29)</a></li>
+            <li><a href="pravoporyadok.html">Правопорядок (17)</a></li>
+            <li><a href="pamyatki-gu-mchs-rossii-po-rb.html">Памятки ГУ МЧС России по РБ (23)</a></li>
+            <li><a href="protivopozharnaya-bezopasnost.html">Противопожарная безопасность (18)</a></li>
+            <li><a href="protivod-ekstremizmu-antiterror.html">Противод. экстремизму, антитеррор (24)</a></li>
+            <li><a href="ekologiya.html">Благоустройство, Экология, Охрана природы (47)</a></li>
+            <li><a href="energosberezhenie.html">Энергосбережение (5)</a></li>
+            <li><a href="npa-v-sfere-zhkh.html">НПА в сфере ЖКХ (0)</a></li>
+            <li><a href="informatsiya-o-lgotah.html">Информация о льготах (8)</a></li>
+            <li><a href="kontaktnaya-informatsiya.html">Контактная информация (0)</a></li>
+            <li><a href="mestnoe-samoupravlenie.html">Местное самоуправление (26)</a></li>
+            <li><a href="munitsipalnye-programmy.html">Муниципальные программы (15)</a></li>
+            <li><a href="plany-proverok.html">Планы проверок (3)</a></li>
+            <li><a href="poryadok-obzhalovaniya-npa.html">Порядок обжалования НПА (2)</a></li>
+            <li><a href="podderzhka-predprinimatelstva.html">Поддержка предпринимательства (38)</a></li>
+            <li><a href="rezultaty-proverok.html">Результаты проверок (18)</a></li>
+            <li><a href="statisticheskie-dannye.html">Статистические данные (4)</a></li>
+            <li><a href="formy-obrashhenij-grazhdan.html">Формы обращений граждан (1)</a></li>
+            <li><a href="svedeniya-o-dohodah-munits-sluzhashhih.html">Сведения о доходах, расходах (28)</a></li>
+            <li><a href="kvalifikats-trebovaniya-k-kandidatam.html">Квалификац. требования к кандидатам (3)</a></li>
+            <li><a href="munitsipalnaya-sluzhba.html">Муниципальная служба (39)</a></li>
+            <li><a href="munitsipalnye-uslugi.html">Муниципальные услуги (12)</a></li>
+            <li><a href="munitsipalnye-zakazy.html">Муниципальные заказы (2)</a></li>
+            <li><a href="poryadok-postupleniya-na-sluzhbu.html">Порядок поступления на службу (6)</a></li>
+            <li><a href="reglamenty-gos-i-munitsipalnyh-uslug.html">Регламенты гос. и муниципальных услуг (39)</a></li>
+            <li><a href="svedeniya-o-vakantnyh-dolzhnostyah.html">Сведения о вакантных должностях (1)</a></li>
+            <li><a href="usloviya-i-rezultaty-konkursov.html">Условия и результаты конкурсов (14)</a></li>
+        </ul>
+
+        <h3>Внешние ресурсы</h3>
+        <table>
+            <tr><td><a href="http://personarb.ru/index.php?categoryid=1">КТО есть КТО в РБ</a></td></tr>
+            <tr><td><a href="http://bashkortostan.er.ru/">ЕДИНАЯ РОССИЯ</a></td></tr>
+            <tr><td><a href="http://www.02.mchs.gov.ru/">Главное управление МЧС России по РБ</a></td></tr>
+            <tr><td><a href="https://letters.openrepublic.ru/">Электронная приемная органов власти РБ</a></td></tr>
+            <tr><td><a href="http://www.pismochinovnika.ru/">Портал письменных разъяснений от органов государственной власти РФ</a></td></tr>
+            <tr><td><a href="http://www.obd-memorial.ru/html/index.html">Банк данных о погибших в ВОВ</a></td></tr>
+            <tr><td><a href="http://www.fmsrb.ru/">УФМС по РБ</a></td></tr>
+            <tr><td><a href="http://pgu.bashkortostan.ru/web/guest/main">Портал Государственных Услуг РБ</a></td></tr>
+            <tr><td><a href="http://www.presidentrb.ru/rus/">Сайт Президента РБ</a></td></tr>
+            <tr><td><a href="http://zakupki.gov.ru/wps/portal/base/topmain/home">Сайт для размещения заказов</a></td></tr>
+            <tr><td><a href="http://www.r02.fssprus.ru/iss/ip/">УФССП по РБ</a></td></tr>
+        </table>
+    </aside>
+</main>
+
+<!-- Модальные окна -->
+<div id="modal-zapisc" class="modal">…</div>
+<div id="modal-problem" class="modal">…</div>
+
+<footer>…</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

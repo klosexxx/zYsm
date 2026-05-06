@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Безопасность населения | Байкинский сельсовет</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-lang="ru">
+
+<header>
+    <div class="header-top">
+        <div class="logo" data-lang-key="logo">Байкинский сельсовет</div>
+        <div class="lang-switch">
+            <button class="lang-btn active" onclick="changeLang('ru')">🇷🇺 Русский</button>
+            <button class="lang-btn" onclick="changeLang('ba')">🇧🇦 Башҡорт</button>
+            <button class="lang-btn" onclick="changeLang('tt')">🇹🇹 Татарча</button>
+            <button class="lang-btn" onclick="changeLang('en')">🇬🇧 English</button>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html" data-lang-key="nav-main">Главная</a></li>
+            <li><a href="o-nashem-poselenii.html" data-lang-key="nav-about">О нашем поселении</a></li>
+            <li><a href="perechen-uchrezhdenij-organizatsij.html">Перечень учреждений, организаций</a></li>
+            <li><a href="iz-istorii-sela-bajki.html">Из истории села Байки</a></li>
+            <li><a href="rik-muzej.html">РИК Музей Караидельский район</a></li>
+            <li><a href="shema-karaidelskogo-rajona.html">Схема Караидельского района</a></li>
+            <li><a href="prokuratura-informiruet.html">Прокуратура информирует</a></li>
+            <li><a href="protivodejstvie-korruptsii.html">Противодействие коррупции</a></li>
+            <li><a href="antiterror.html">Безопасность населения</a></li>
+            <li><a href="podderzhka-predprinimatelstva.html">Поддержка предпринимательства</a></li>
+            <li><a href="mestnoe-samoupravlenie.html">Местное самоуправление</a></li>
+            <li><a href="uslugi.html" data-lang-key="nav-services">Услуги</a></li>
+            <li><a href="karta.html" data-lang-key="nav-map">Интерактивная карта</a></li>
+            <li><a href="lk.html" data-lang-key="nav-cabinet">Личный кабинет</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<main>
+    <section class="content">
+        <h2>Безопасность населения (Антитеррор)</h2>
+        <p>В этом разделе собраны памятки, документы и рекомендации по обеспечению безопасности, действиям в чрезвычайных ситуациях и противодействию терроризму.</p>
+
+        <h3>Документы</h3>
+        <ul>
+            <li><a href="http://sp-baiki.ru/kompleksnyj-plan-protivodejstviya-ideologii-terrorizma-v-rossijskoj-federatsii-na-2024-2028-gody/">Комплексный план противодействия идеологии терроризма в РФ на 2024–2028 годы</a></li>
+            <li><a href="http://sp-baiki.ru/federalnyj-zakon-ot-06-03-2006-g-35-fz-o-protivodejstvii-terrorizmu/">Федеральный закон от 06.03.2006 № 35-ФЗ «О противодействии терроризму»</a></li>
+            <li><a href="http://sp-baiki.ru/pravila-bezopasnogo-povedeniya-v-sotsialnyh-setyah-chto-dolzhny-znat-vzroslye-i-deti/">Правила безопасного поведения в социальных сетях</a></li>
+        </ul>
+
+        <h3>Памятки для населения</h3>
+        <ul>
+            <li><a href="pamyatki-gu-mchs-rossii-po-rb.html">Памятки ГУ МЧС России по РБ</a></li>
+            <li><a href="protivopozharnaya-bezopasnost.html">Противопожарная безопасность</a></li>
+            <li><a href="bezopasnost-na-vodoemah.html">Безопасность на водоемах</a></li>
+            <li><a href="protivod-ekstremizmu-antiterror.html">Противодействие экстремизму и терроризму</a></li>
+        </ul>
+
+        <h3>Экстренные телефоны</h3>
+        <ul>
+            <li>Единый номер вызова экстренных служб: 112</li>
+            <li>Пожарная охрана: 101</li>
+            <li>Полиция: 102</li>
+            <li>Скорая помощь: 103</li>
+        </ul>
+    </section>
+
+    <aside class="sidebar">...</aside>
+</main>
+
+<!-- Модальные окна -->
+<div id="modal-zapisc" class="modal">
+    <div class="modal-content">
+        <h3 data-lang-key="record-title">Записаться на приём к главе</h3>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="ФИО" required class="form-input"><br><br>
+            <input type="tel" placeholder="Телефон" required class="form-input"><br><br>
+            <textarea placeholder="Тема обращения" required class="form-textarea"></textarea><br><br>
+            <button type="submit" data-lang-key="send" class="form-submit">Отправить заявку</button>
+        </form>
+    </div>
+</div>
+
+<div id="modal-problem" class="modal">
+    <div class="modal-content">
+        <h3 data-lang-key="problem-title">Сообщить о проблеме</h3>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Адрес" required class="form-input"><br><br>
+            <textarea placeholder="Опишите проблему" required class="form-textarea"></textarea><br><br>
+            <button type="submit" data-lang-key="send" class="form-submit">Отправить сообщение</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p data-lang-key="footer-text">Официальный сайт администрации Байкинского сельсовета © 2026</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
